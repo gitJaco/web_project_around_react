@@ -1,12 +1,12 @@
 
-# Titulo del proyecto 13
+# Titulo del proyecto 14
 
 TripleTen web_project_around_react
 
 # Descripción
 
 La principal carateristica de este proyecto es que se uso el framework react
-implementando los hooks. Tambien se uso Vite.
+obteniendo la informacion desde la api
 
 # Tecnologias y caracteristicas utilizadas
 
@@ -30,6 +30,8 @@ implementando los hooks. Tambien se uso Vite.
 -React
 -Vite
 -npm
+-useState
+-useContext
 
 # Autor
 
