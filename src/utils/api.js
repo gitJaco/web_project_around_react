@@ -117,7 +117,7 @@ class Api {
 }
 
 export const api = new Api({
-  baseUrl: "https://api.jacojavascript.com",
+  baseUrl: "https://around-api.es.tripleten-services.com/v1",
   headers: {
     authorization: "b5f302dc-9351-4391-bfab-71b2f122cab7",
     "Content-Type": "application/json",
